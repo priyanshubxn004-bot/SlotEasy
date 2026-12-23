@@ -1,0 +1,2 @@
+import {BookingConfirmation,Button} from '../components/ui'
+export default function Confirmation({booking,onHome}){return <div className="confirmation-page"><BookingConfirmation b={booking}/><div className="actions"><Button variant="outline" onClick={()=>window.print()}>Print summary ↗</Button><Button onClick={onHome}>Explore more services →</Button></div><p className="hint center">Portfolio prototype · No real appointment or payment has been processed.</p></div>}
